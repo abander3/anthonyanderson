@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" font-family="Arial,sans-serif">
+<rect width="1000" height="560" rx="18" fill="#f3f6fa"/>
+<rect width="1000" height="100" rx="18" fill="#18365c"/>
+<text x="32" y="43" font-size="30" font-weight="bold" fill="white">Daily scrap report</text>
+<text x="32" y="76" font-size="18" fill="#d4e5f8">Example backflush summary</text>
+<rect x="30" y="122" width="460" height="90" rx="10" fill="white" stroke="#b7c9dc"/>
+<text x="50" y="152" font-size="18" fill="#47617b">Work order A</text>
+<text x="50" y="189" font-size="28" font-weight="bold" fill="#18365c">12 ft</text>
+<rect x="510" y="122" width="460" height="90" rx="10" fill="white" stroke="#b7c9dc"/>
+<text x="530" y="152" font-size="18" fill="#47617b">Work order B</text>
+<text x="530" y="189" font-size="28" font-weight="bold" fill="#18365c">8 ft</text>
+<rect x="30" y="227" width="460" height="90" rx="10" fill="white" stroke="#b7c9dc"/>
+<text x="50" y="257" font-size="18" fill="#47617b">Work order C</text>
+<text x="50" y="294" font-size="28" font-weight="bold" fill="#18365c">0 ft</text>
+<rect x="510" y="227" width="460" height="90" rx="10" fill="white" stroke="#b7c9dc"/>
+<text x="530" y="257" font-size="18" fill="#47617b">Total scrap</text>
+<text x="530" y="294" font-size="28" font-weight="bold" fill="#18365c">20 ft</text>
+<text x="32" y="540" font-size="16" fill="#47617b">Portfolio illustration • synthetic data / conceptual layout</text>
+</svg>

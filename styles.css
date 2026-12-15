@@ -1478,3 +1478,8 @@ a{color:inherit;text-decoration:none}
     max-height:none;
   }
 }
+
+/* Portfolio update: preserve both people in the landscape hero photograph. */
+.heroIntro .heroPhotoFrame { aspect-ratio: 4/3; }
+.heroIntro .heroPhoto { object-fit: contain; }
+.timelineImg.portfolioIllustration img { object-fit: contain; }
